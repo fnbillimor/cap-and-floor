@@ -1,0 +1,2 @@
+﻿index,name,tech,template_name,cost_region,avail_index,inv_cost,pmax,c_f,c_v,econ_life,aux,tax_life,c_f_orig,access_charge,order_index,ramp_up,ramp_down,min_load,min_up,min_down,start_cost,shut_cost,heat_rate,vom
+1,OCGT,OCGT,OCGT,mid,22,1206000,1,16700,140,20,0,20,12200,4500,1,4,4,0.5,1,1,100,0,10.9,30.54

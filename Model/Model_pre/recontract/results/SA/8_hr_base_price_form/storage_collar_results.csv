@@ -1,0 +1,12 @@
+Metric,Value
+Gearing (%),69.9
+Storage floor threshold,1.0277446079360064e7
+Storage cap threshold,1.0362045200254297e8
+Storage cap risk neutral threshold,1.7454202710529476e7
+Storage floor percentile,57.0
+Storage cap percentile,100.0
+Storage cap percentile - risk neutral,73.0
+Storage collar per MW per qtr (financing),-9804.328896380028
+Storage collar per MW per qtr (risk-neutral),-15.619177624945223
+Storage collar per MW valuation (financing),-307139.5560503193
+Storage collar total valuation (financing),-7.678488901257981e7

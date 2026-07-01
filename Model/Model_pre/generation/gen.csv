@@ -1,0 +1,7 @@
+﻿index,name,tech,template_name,cost_region,avail_index,inv_cost,pmax,c_f,c_v,econ_life,aux,tax_life,c_f_orig,access_charge,order_index
+1,PA_wind low,wind,PA_wind,low,1,1960000,200,29500,2,25,0.0028,20,25000,4500,1
+2,PA_wind medium,wind,PA_wind,medium,1,2106000,200,33500,2,25,0.0028,20,29000,4500,2
+3,PA_wind high,wind,PA_wind,high,1,2252000,200,36500,2,25,0.0028,20,32000,4500,3
+4,PA_solar low,solar,PA_solar,low,6,936000,200,22500,2,25,0.002,20,18000,4500,4
+5,PA_solar medium,solar,PA_solar,medium,6,1015000,200,24500,2,25,0.002,20,20000,4500,5
+6,PA_solar high,solar,PA_solar,high,6,1093000,200,26500,2,25,0.002,20,22000,4500,6

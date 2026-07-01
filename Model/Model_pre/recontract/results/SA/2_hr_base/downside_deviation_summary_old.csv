@@ -1,0 +1,37 @@
+ContractType,x_fac,AssetType,DownsideDeviation
+No Contract,0,Storage,0.037041777
+No Contract,0.5,Storage,0.039560307
+No Contract,1.5,Storage,0.037906327
+No Contract,base,Storage,0.038804775
+Toll Imperfect,0,Storage,0.054380488
+Toll Imperfect,0.5,Storage,0.057807244
+Toll Imperfect,1.5,Storage,0.054410471
+Toll Imperfect,base,Storage,0.002255646
+Toll Perfect,0,Storage,0.057777858
+Toll Perfect,0.5,Storage,0.061331411
+Toll Perfect,1.5,Storage,0.057372337
+Toll Perfect,base,Storage,0.002861891
+TB Perfect,0,Storage,0.061145653
+TB Perfect,0.5,Storage,0.064771834
+TB Perfect,1.5,Storage,0.060075427
+TB Perfect,base,Storage,0.015305331
+Collar,0,Storage,0.037544686
+Collar,0.5,Storage,0.041132883
+Collar,1.5,Storage,0.037796571
+Collar,base,Storage,0.030387584
+No Contract,0,Generation,0.077491931
+No Contract,0.5,Generation,0.086643703
+No Contract,1.5,Generation,0.087021485
+No Contract,base,Generation,0.089183516
+Toll Imperfect,0,Generation,0.161131899
+Toll Imperfect,0.5,Generation,0.164580228
+Toll Imperfect,1.5,Generation,0.153910277
+Toll Imperfect,base,Generation,0.000932842
+Cap Imperfect,0,Generation,0.217872876
+Cap Imperfect,0.5,Generation,0.219988156
+Cap Imperfect,1.5,Generation,0.206125214
+Cap Imperfect,base,Generation,0.066089399
+Collar,0,Generation,0.080081626
+Collar,0.5,Generation,0.090255314
+Collar,1.5,Generation,0.086148237
+Collar,base,Generation,0.079924579
